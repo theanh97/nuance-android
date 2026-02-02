@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Phản hồi Cảm ứng</string>
+    <string name="haptic_service_summary">Cung cấp phản hồi rung và âm thanh khi sử dụng bút cảm ứng.</string>
+</resources>
